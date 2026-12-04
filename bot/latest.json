@@ -1,0 +1,27 @@
+{
+  "version": "0.2.1",
+  "notes": "・v0.1.0 などの旧DB（版1）が残っている場合、初回起動時に自動退避して新しく作成します。受信箱・固定したボード・使用量・履歴は新しく始まります。Bot・会話・設定・ページはそのまま残り、以前のDBは設定フォルダの隣の jp.gemba.bot-db-backups/ に保存されます\n・アプリが新しい版を自動で確かめ、準備ができたらお知らせするようになりました\n・更新を入れるのは「今すぐ再起動して更新」を押したときだけです。Bot の作業中や会議中は入れません",
+  "pub_date": "2026-12-01T10:00:34Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/i-repo-community/i-repo-gemba-os-releases/releases/download/gembaos-bot-v0.2.1/GEMBAOS.BOT_0.2.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcHVEWFFJaHZuY2I0cG5PUS9tSENUZjl0djZLbitrbjBXanh0NW5yRUxwUjRrWC96VFFRdllPVXk4c3MxM1k0d3RNV0NSNW5DV0dXcE5KODFNQlF1bW1CeFlua0dZT0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE5MjMzCWZpbGU6R0VNQkFPUy5CT1RfMC4yLjFfdW5pdmVyc2FsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMQpHaFR6d1pHam1BY0xwUXNkWTlsVlBPakZsZWY0cm9MS3FCRnlLSnlIVjVhVXB2elFTV1l0MkQxYXd0bW0zUDZxcGZkNUowdUoyRSs0aC9OLzRtOXZEUT09Cg=="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/i-repo-community/i-repo-gemba-os-releases/releases/download/gembaos-bot-v0.2.1/GEMBAOS.BOT_0.2.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcHVEWFFJaHZuY2I0cG5PUS9tSENUZjl0djZLbitrbjBXanh0NW5yRUxwUjRrWC96VFFRdllPVXk4c3MxM1k0d3RNV0NSNW5DV0dXcE5KODFNQlF1bW1CeFlua0dZT0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE5MjMzCWZpbGU6R0VNQkFPUy5CT1RfMC4yLjFfdW5pdmVyc2FsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMQpHaFR6d1pHam1BY0xwUXNkWTlsVlBPakZsZWY0cm9MS3FCRnlLSnlIVjVhVXB2elFTV1l0MkQxYXd0bW0zUDZxcGZkNUowdUoyRSs0aC9OLzRtOXZEUT09Cg=="
+    },
+    "windows-x86_64-nsis": {
+      "url": "https://github.com/i-repo-community/i-repo-gemba-os-releases/releases/download/gembaos-bot-v0.2.1/GEMBAOS.BOT_0.2.1_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcHVEWFFJaHZuY2Q4MG5XUjJlV3lhOGpTZ1hFUWZaZU9EUmMvb3h1RHAvazIwZWIrRmlmMURzaTl6VVdKZWpkeWZJZXJxd3dOTmticjc5K3pMaUwzSS8zYldLN0dzTFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE5MjM0CWZpbGU6R0VNQkFPUy5CT1RfMC4yLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4xCnNJUlZ1bHV2MFJXZFVTUEIzT0Jpc0JTQnNjYnFxbzJ4bHJ5RDFRK1lxSjYwRXFiWlBsSmRkbTNwRXlFdVdFSmhhNVMrbmphdXljWVIwQ0pzY3dRV0R3PT0K"
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/i-repo-community/i-repo-gemba-os-releases/releases/download/gembaos-bot-v0.2.1/GEMBAOS.BOT_0.2.1_x64_ja-JP.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcHVEWFFJaHZuY1hVNUZKcWZnaUkzL2NvU1Q4ZHpDbW55dThqbCt1c2pMTVIrSThmVFRJRlhyRTVhVjJQTWF2VVRvRzhGR1l6MVF4OU9YOVcyT3lvY0wyZTc0TGF2SlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE5MjM0CWZpbGU6R0VNQkFPUy5CT1RfMC4yLjFfeDY0X2phLUpQLm1zaQl2ZXJzaW9uOjAuMi4xClpoOUZScXNzMERTbEF5T2k2aFd6cmljVWo2Zko3NHdyelFtR0wzTXdnQmc2dG1ldVBkSFNxc0JUZENXdUVrL1o1UEg2WEJ5Z0xEeE5EY2dBZExBREJBPT0K"
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/i-repo-community/i-repo-gemba-os-releases/releases/download/gembaos-bot-v0.2.1/GEMBAOS.BOT_0.2.1_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcHVEWFFJaHZuY2Q4MG5XUjJlV3lhOGpTZ1hFUWZaZU9EUmMvb3h1RHAvazIwZWIrRmlmMURzaTl6VVdKZWpkeWZJZXJxd3dOTmticjc5K3pMaUwzSS8zYldLN0dzTFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE5MjM0CWZpbGU6R0VNQkFPUy5CT1RfMC4yLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4xCnNJUlZ1bHV2MFJXZFVTUEIzT0Jpc0JTQnNjYnFxbzJ4bHJ5RDFRK1lxSjYwRXFiWlBsSmRkbTNwRXlFdVdFSmhhNVMrbmphdXljWVIwQ0pzY3dRV0R3PT0K"
+    }
+  }
+}
