@@ -1,0 +1,27 @@
+{
+  "version": "0.3.0",
+  "notes": "・GEMBAOS データコネクト専用の MCP 接続と現場データ画面をなくしました。i-Reporter の帳票は、これまでどおり i-Reporter への接続で読めます\n・「GEMBAOS の新しい配信」で動いていたルーチンは、内容を残して止まります。ルーチンの編集で別の起動条件を選んで保存すると再開できます\n・つながりから入れたスキルが、どこに入ったか分かるようにしました",
+  "pub_date": "2026-12-10T07:40:26Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/i-repo-community/i-repo-gemba-os-releases/releases/download/gembaos-bot-v0.3.0/GEMBAOS.BOT_0.3.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcHVEWFFJaHZuY2RoSUZzMWlkNG9CWmJCYWMweXhaLzBQTXoxOEtvbTBGemZWMG1KU0pwNHVnV2RNNUhEREJoOHZQdnBWdndBS1l3eGUybFhDOFRsQndqNklFc3pJbWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODg4NDI1CWZpbGU6R0VNQkFPUy5CT1RfMC4zLjBfdW5pdmVyc2FsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuMApFRzMyRG5Jeno1T1FrcjI3K1FIUVVzVnRUcnRka3c0dXZiSHBrNUFGUDFXQUpQYy9tcnVrOWgvTzB0TmJzaEhTb1I0VDZvbWtLYW10MkhLNmxaakpBZz09Cg=="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/i-repo-community/i-repo-gemba-os-releases/releases/download/gembaos-bot-v0.3.0/GEMBAOS.BOT_0.3.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcHVEWFFJaHZuY2RoSUZzMWlkNG9CWmJCYWMweXhaLzBQTXoxOEtvbTBGemZWMG1KU0pwNHVnV2RNNUhEREJoOHZQdnBWdndBS1l3eGUybFhDOFRsQndqNklFc3pJbWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODg4NDI1CWZpbGU6R0VNQkFPUy5CT1RfMC4zLjBfdW5pdmVyc2FsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuMApFRzMyRG5Jeno1T1FrcjI3K1FIUVVzVnRUcnRka3c0dXZiSHBrNUFGUDFXQUpQYy9tcnVrOWgvTzB0TmJzaEhTb1I0VDZvbWtLYW10MkhLNmxaakpBZz09Cg=="
+    },
+    "windows-x86_64-nsis": {
+      "url": "https://github.com/i-repo-community/i-repo-gemba-os-releases/releases/download/gembaos-bot-v0.3.0/GEMBAOS.BOT_0.3.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcHVEWFFJaHZuY2VaZ2diMEZkUHltOVhNOXJNcFRLYWZGUVZ1dU1zMjVWWlpZV2hMRTViT3BSRWljMVoxcWE3Yjd1WUV1OW1ZYkxYNTZ2Q1U3eDlLZDBRdW9LZVZoZ2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODg4NDI2CWZpbGU6R0VNQkFPUy5CT1RfMC4zLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4wClJyU09GNDFiek5FaEo1SENCdTBUcnk1VjgrSzVZNkV1SnROTVQ3NEcrdlFlZWRoSU9DNW55QnE5eXZRMFh2M0dJWHNxZjRLdks3L1BOMlc2TFhudkFBPT0K"
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/i-repo-community/i-repo-gemba-os-releases/releases/download/gembaos-bot-v0.3.0/GEMBAOS.BOT_0.3.0_x64_ja-JP.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcHVEWFFJaHZuY1hDYTY0czlkSTFoN3Q0R0tjRkN4Yk5mMTZ5ak9QcTB1aGR1VlNDWFQ2bWVsUUpUN0JVeDBoSkFEUmRVWVJHVGF6bW5Ob1RTWGhiUmQyUmZnRTQ4YkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODg4NDI2CWZpbGU6R0VNQkFPUy5CT1RfMC4zLjBfeDY0X2phLUpQLm1zaQl2ZXJzaW9uOjAuMy4wCnI4NWh1azVoZHoyRDVYQXZzTEppTTVBT0tIZXNxZVZDRHdMQXFUUytqOFFmdHZaNW9hV2x2SllncDhGbUdBKzZkTWxjUGs1SXRKbWxlRC9pSmdqakR3PT0K"
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/i-repo-community/i-repo-gemba-os-releases/releases/download/gembaos-bot-v0.3.0/GEMBAOS.BOT_0.3.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcHVEWFFJaHZuY2VaZ2diMEZkUHltOVhNOXJNcFRLYWZGUVZ1dU1zMjVWWlpZV2hMRTViT3BSRWljMVoxcWE3Yjd1WUV1OW1ZYkxYNTZ2Q1U3eDlLZDBRdW9LZVZoZ2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODg4NDI2CWZpbGU6R0VNQkFPUy5CT1RfMC4zLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4wClJyU09GNDFiek5FaEo1SENCdTBUcnk1VjgrSzVZNkV1SnROTVQ3NEcrdlFlZWRoSU9DNW55QnE5eXZRMFh2M0dJWHNxZjRLdks3L1BOMlc2TFhudkFBPT0K"
+    }
+  }
+}
