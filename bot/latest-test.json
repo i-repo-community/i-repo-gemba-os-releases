@@ -1,27 +1,27 @@
 {
-  "version": "0.4.2",
-  "notes": "・更新の配布元を新しい場所に移しました。機能の変更はありません",
-  "pub_date": "2026-12-21T06:59:20Z",
+  "version": "0.5.0",
+  "notes": "・「Bot 作成係」と話しながら Bot を作れるようになりました。案を確かめて承認すると入ります。ほかの Bot にも「Bot 作成権限」を付けられます\n・Bot ごとに使える道具を絞れるようになりました。Bot は .env などの秘密のファイルを読みません\n・朝のまとめに、直したほうがよい Bot、様子のおかしいルーチン、いつもより多い使用量を出すようにしました\n・この PC のナレッジ（オントロジー）を直接呼べるようになりました\n・作業中の Bot を削除すると、その作業を止めるようにしました",
+  "pub_date": "2026-12-24T12:09:01Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/i-repo/gembaos-releases/releases/download/gembaos-bot-v0.4.2/GEMBAOS.BOT_0.4.2_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcHVEWFFJaHZuY2VnQ0Y1cnB1a1FqeDRLRUd2RUFKM2hEeUc4V1h3MXh6L09IMno1VUh5ZlhMeS9MeFJIbXJaYkxjcTgzSGZSd2RPSWthVWpCZ1d4anpacGV1b1FaSXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM2MzU5CWZpbGU6R0VNQkFPUy5CT1RfMC40LjJfdW5pdmVyc2FsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjQuMgpxSG41QWtTOEFmV3cra1NnWEtocHhiSURNd3ZTZHI3UEhxZTJYOHpEd1RUWXcrdXE2UXhsYysxZGdrZFhvRVNCZ0NWdWEvL3hqRGc1RmhTNFQzWmhEQT09Cg=="
+      "url": "https://github.com/i-repo/gembaos-releases/releases/download/gembaos-bot-v0.5.0/GEMBAOS.BOT_0.5.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcHVEWFFJaHZuY1NpbkE4Y3lPSDhFVStudHVjOVkwbzIzak9XSVlpa3lDWW5YR1I4Ymp5QWVvamFyT2hrUEdwelBsK0VDUUhzU1BMbWNPOThrU0U0dlc1MjlpUmZpS0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE0MTM5CWZpbGU6R0VNQkFPUy5CT1RfMC41LjBfdW5pdmVyc2FsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjUuMAowKy8wZ09YYXQydFZ3bEFNT0U4OTFWRTRzRkcwTWhCTW5EM1B3d2tvVnJNbk0rdWNrK0J5SjFiNm1TbjlpdW5HTUgyaGl4N1hWZFBFQWNyc2crOWNBdz09Cg=="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/i-repo/gembaos-releases/releases/download/gembaos-bot-v0.4.2/GEMBAOS.BOT_0.4.2_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcHVEWFFJaHZuY2VnQ0Y1cnB1a1FqeDRLRUd2RUFKM2hEeUc4V1h3MXh6L09IMno1VUh5ZlhMeS9MeFJIbXJaYkxjcTgzSGZSd2RPSWthVWpCZ1d4anpacGV1b1FaSXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM2MzU5CWZpbGU6R0VNQkFPUy5CT1RfMC40LjJfdW5pdmVyc2FsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjQuMgpxSG41QWtTOEFmV3cra1NnWEtocHhiSURNd3ZTZHI3UEhxZTJYOHpEd1RUWXcrdXE2UXhsYysxZGdrZFhvRVNCZ0NWdWEvL3hqRGc1RmhTNFQzWmhEQT09Cg=="
+      "url": "https://github.com/i-repo/gembaos-releases/releases/download/gembaos-bot-v0.5.0/GEMBAOS.BOT_0.5.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcHVEWFFJaHZuY1NpbkE4Y3lPSDhFVStudHVjOVkwbzIzak9XSVlpa3lDWW5YR1I4Ymp5QWVvamFyT2hrUEdwelBsK0VDUUhzU1BMbWNPOThrU0U0dlc1MjlpUmZpS0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE0MTM5CWZpbGU6R0VNQkFPUy5CT1RfMC41LjBfdW5pdmVyc2FsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjUuMAowKy8wZ09YYXQydFZ3bEFNT0U4OTFWRTRzRkcwTWhCTW5EM1B3d2tvVnJNbk0rdWNrK0J5SjFiNm1TbjlpdW5HTUgyaGl4N1hWZFBFQWNyc2crOWNBdz09Cg=="
     },
     "windows-x86_64-nsis": {
-      "url": "https://github.com/i-repo/gembaos-releases/releases/download/gembaos-bot-v0.4.2/GEMBAOS.BOT_0.4.2_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcHVEWFFJaHZuY1RUVUNkeklWZWJjVGhhM0x6S2dJN21hd1o0YXY5ZWNYdUpyVjNwcml1KzV6ZDgyYk1Td2lTaVg5Rks3SlRCelp2cnpFUXFpVnZ0L216TEY4N3NwQWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM2MzU5CWZpbGU6R0VNQkFPUy5CT1RfMC40LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4yCnRocmNEbWc2ak1nUUNuQUNoa01LZzF6ZERROUgwVnZOTUY2MXUzS1N5Zisxb3VCT1pNT0lPVm82bHBIMGp1L3FpRjEvZEJBVUMyZ0Y5ZmVVeXdDMkRRPT0K"
+      "url": "https://github.com/i-repo/gembaos-releases/releases/download/gembaos-bot-v0.5.0/GEMBAOS.BOT_0.5.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcHVEWFFJaHZuY1hxQVBqQnJPMEZod3NGMTg1QjRmdzVJY2ZyLytyclZlNlpVSUl2bkgvWS91RVBSMGwvYWk1dmRxYzFLNVhIU0c4d3ZyelEwSkJYRnpLMWhvbXk5eHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE0MTQwCWZpbGU6R0VNQkFPUy5CT1RfMC41LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4wCjBXMnJNMG5XZGFPQmExVk8vdlpPcTlsanhTNXhvS3JLelJXTWFUdTFvLzdKczRSU1gwajBSRXdwNU5YRW9JcVZ6VGM4U00zcGVqK1ViTXh5OFNnZkNnPT0K"
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/i-repo/gembaos-releases/releases/download/gembaos-bot-v0.4.2/GEMBAOS.BOT_0.4.2_x64_ja-JP.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcHVEWFFJaHZuY1N3S2hGeTAvbXdkR29VMUV6WFZYWTlycUhwai93clFNOVdXL2lnMlFPWFFhQVlZeXBydnIxTmEza3FoakU5NWN5TDVxMVdvN2wxM0hVRFdMVnhTWkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM2MzYwCWZpbGU6R0VNQkFPUy5CT1RfMC40LjJfeDY0X2phLUpQLm1zaQl2ZXJzaW9uOjAuNC4yCjJDY2EzaUM0VUQwNGd3WkdJYnNsNDZ2TDJFS3Jkb1dYblVDMmF4bnRhQ1pBT05hSmdpcVg0OStjemxmS0htdEJ4MWNVVTIzd2U0MCtWTC9XMlI0RkFBPT0K"
+      "url": "https://github.com/i-repo/gembaos-releases/releases/download/gembaos-bot-v0.5.0/GEMBAOS.BOT_0.5.0_x64_ja-JP.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcHVEWFFJaHZuY1Uvdi90UVFpSm9zbFprUW51QXJwVGV2dlpXOFhVNHVqNFpYNlN2STd0aTh4byt6WVg0R1Z2bUlRWnpBRmJNTnFubjFCTmhqSnFRb0doZksvSHhvREFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE0MTQwCWZpbGU6R0VNQkFPUy5CT1RfMC41LjBfeDY0X2phLUpQLm1zaQl2ZXJzaW9uOjAuNS4wCmxNQ3o5ajJkcGl2R1VHMGhIRzFLdmt6K3dTYXJYSXFXSkE1blZWRldLaHMrQ0xueTJjYzZDOVUrTGc4UkVIeWtLK3Rwd2s4em5Jb1E2MUoxd3l4NkFnPT0K"
     },
     "windows-x86_64": {
-      "url": "https://github.com/i-repo/gembaos-releases/releases/download/gembaos-bot-v0.4.2/GEMBAOS.BOT_0.4.2_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcHVEWFFJaHZuY1RUVUNkeklWZWJjVGhhM0x6S2dJN21hd1o0YXY5ZWNYdUpyVjNwcml1KzV6ZDgyYk1Td2lTaVg5Rks3SlRCelp2cnpFUXFpVnZ0L216TEY4N3NwQWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM2MzU5CWZpbGU6R0VNQkFPUy5CT1RfMC40LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4yCnRocmNEbWc2ak1nUUNuQUNoa01LZzF6ZERROUgwVnZOTUY2MXUzS1N5Zisxb3VCT1pNT0lPVm82bHBIMGp1L3FpRjEvZEJBVUMyZ0Y5ZmVVeXdDMkRRPT0K"
+      "url": "https://github.com/i-repo/gembaos-releases/releases/download/gembaos-bot-v0.5.0/GEMBAOS.BOT_0.5.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcHVEWFFJaHZuY1hxQVBqQnJPMEZod3NGMTg1QjRmdzVJY2ZyLytyclZlNlpVSUl2bkgvWS91RVBSMGwvYWk1dmRxYzFLNVhIU0c4d3ZyelEwSkJYRnpLMWhvbXk5eHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE0MTQwCWZpbGU6R0VNQkFPUy5CT1RfMC41LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4wCjBXMnJNMG5XZGFPQmExVk8vdlpPcTlsanhTNXhvS3JLelJXTWFUdTFvLzdKczRSU1gwajBSRXdwNU5YRW9JcVZ6VGM4U00zcGVqK1ViTXh5OFNnZkNnPT0K"
     }
   }
 }
